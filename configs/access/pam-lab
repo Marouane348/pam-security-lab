@@ -1,0 +1,4 @@
+auth required pam_unix.so
+
+account required pam_access.so accessfile=/etc/security/access-lab.conf
+account required pam_unix.so
