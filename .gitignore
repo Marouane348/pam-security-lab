@@ -1,0 +1,18 @@
+# Machines virtuelles et gros fichiers
+*.vdi
+*.vbox
+*.vbox-prev
+*.ova
+*.ovf
+
+# Sauvegardes et fichiers temporaires
+*.backup
+*.bak
+*.tmp
+*.log
+~$*
+
+# Secrets et fichiers locaux
+.env
+*.key
+*.pem

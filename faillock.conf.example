@@ -1,0 +1,5 @@
+# Exemple de politique pam_faillock — à adapter et valider sur la distribution cible
+deny = 3
+fail_interval = 900
+unlock_time = 600
+audit
